@@ -523,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0476-number-complement](https://github.com/Govind-ji/LeetCode/tree/master/0476-number-complement) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Govind-ji/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Govind-ji/LeetCode/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Knapsack Problem
