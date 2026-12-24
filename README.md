@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Govind-ji/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Govind-ji/LeetCode/tree/master/0189-rotate-array) |
 | [0264-ugly-number-ii](https://github.com/Govind-ji/LeetCode/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/Govind-ji/LeetCode/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/Govind-ji/LeetCode/tree/master/0384-shuffle-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Govind-ji/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Govind-ji/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -575,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Govind-ji/LeetCode/tree/master/0319-bulb-switcher) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Govind-ji/LeetCode/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Bubble Sort
 |  |
