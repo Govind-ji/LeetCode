@@ -1,10 +1,10 @@
 class Solution {
-public:
+public:   //dutch flag algo
     void sortColors(vector<int>& nums) {
-        int l=0;
         int n=nums.size();
-        int r=n-1;
+        int l=0;
         int i=0;
+        int r=n-1;
         while(i<=r)
         {
             if(nums[i]==2)
@@ -14,12 +14,12 @@ public:
             }
             else if(nums[i]==0)
             {
-                swap(nums[i],nums[l]);
+                swap(nums[l],nums[i]);
                 l++;
                 i++;
             }
-            else
+            else 
             i++;
-        }
+        }  
     }
 };
